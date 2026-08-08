@@ -1,23 +1,7 @@
-# ===== 원본 데이터 (용량 큼) =====
-data/
-*.fastq
-*.fastq.gz
-*.fq
-*.fq.gz
-*.sra
-
-# ===== Kraken2 DB (수십GB, 재구축 가능) =====
-kraken2_db/
-*.k2d
-*.k2
-
-# ===== 분류 중간 결과 (재생성 가능, 용량 큼) =====
-*.kraken
-*.kraken2
-
-# ===== 로그 =====
+.DS_Store
 logs/
 *.log
-
-# ===== OS =====
-.DS_Store
+.Rhistory
+.RData
+__pycache__/
+*.pyc
